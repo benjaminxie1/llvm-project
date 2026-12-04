@@ -13,6 +13,7 @@ include "llvm/TableGen/SetTheory.td"
 def all_of;
 def any_of;
 def not;
+def none_of;
 
 // Composable predicate leaf expressed as a C++ boolean over an
 // `Triple TT`. Generally should check a single triple property.
@@ -25,12 +26,12 @@ class LibcallPredicate<code cond> {
 // triple.
 //
 // The condition is expressed as a `dag` of LibcallPredicates combined
-// with the all_of/any_of/not operators, which the emitter lowers to
+// with the all_of/any_of/none_of/not operators, which the emitter lowers to
 // the a boolean function of a Triple named TT (and other constructor
 // arguments of RuntimeLibcallsInfo).
 class RuntimeLibcallAvailability<dag cond = (?)> {
-  // Composable form: (all_of/any_of/not <LibcallPredicate>...). The `(?)`
-  // placeholder default means the libcall is always available.
+  // Composable form: (all_of/any_of/none_of/not <LibcallPredicate>...). The
+  // `(?)` placeholder default means the libcall is always available.
   dag CondDag = cond;
 }
 
@@ -102,6 +103,7 @@ def Ptr : FuncArgType;      // Any pointer type.
 def CFltPair : FuncArgType; // struct { float, float }
 def CDblPair : FuncArgType; // struct { double, double }
 def AllocaPtr : FuncArgType; // Pointer in the alloca address space.
+def ProgramPtr : FuncArgType; // Pointer in the program address space.
 def Struct : FuncArgType;   // Any struct type.
 def Ellip : FuncArgType;    // The ellipsis (...).
 def Same : FuncArgType;     // Same argument type as the previous one.
