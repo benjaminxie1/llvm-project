@@ -905,8 +905,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -917,8 +915,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -928,8 +924,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -951,7 +945,7 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -990,8 +984,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1088,8 +1080,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1100,8 +1090,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1111,8 +1099,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1134,7 +1120,7 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -1163,8 +1149,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1175,8 +1159,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1186,8 +1168,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1209,7 +1189,7 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -1229,8 +1209,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1241,8 +1219,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1252,8 +1228,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1275,7 +1249,7 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -1314,8 +1288,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1383,8 +1355,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1442,8 +1412,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1454,8 +1422,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1465,8 +1431,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -1488,7 +1452,7 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -1848,8 +1812,10 @@ add_header_library(
   HDRS
     isnan.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.fp_bits
     libc.src.__support.macros.config
+    libc.src.__support.macros.properties.cpu_features
 )
 
 add_header_library(
@@ -1857,8 +1823,10 @@ add_header_library(
   HDRS
     isnanf.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.fp_bits
     libc.src.__support.macros.config
+    libc.src.__support.macros.properties.cpu_features
 )
 
 add_header_library(
@@ -1886,8 +1854,11 @@ add_header_library(
   HDRS
     isnanl.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.fp_bits
     libc.src.__support.macros.config
+    libc.src.__support.macros.properties.cpu_features
+    libc.src.__support.macros.properties.types
 )
 
 add_header_library(
@@ -2893,10 +2864,9 @@ add_header_library(
   HDRS
     copysign.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.manipulation_functions
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -2907,8 +2877,6 @@ add_header_library(
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.FPUtil.manipulation_functions
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -2916,10 +2884,9 @@ add_header_library(
   HDRS
     copysignf.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.manipulation_functions
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -2948,10 +2915,13 @@ add_header_library(
     copysignf16.h
   DEPENDS
     libc.include.llvm-libc-macros.float16_macros
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.manipulation_functions
     libc.src.__support.macros.config
+    libc.src.__support.macros.properties.architectures
+    libc.src.__support.macros.properties.cpu_features
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -3509,10 +3479,9 @@ add_header_library(
   HDRS
     fabs.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -3530,10 +3499,9 @@ add_header_library(
   HDRS
     fabsf.h
   DEPENDS
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -3562,10 +3530,13 @@ add_header_library(
     fabsf16.h
   DEPENDS
     libc.include.llvm-libc-macros.float16_macros
+    libc.src.__support.CPP.type_traits
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
+    libc.src.__support.macros.properties.architectures
+    libc.src.__support.macros.properties.compiler
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
@@ -3940,8 +3911,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -4036,8 +4005,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -4048,8 +4015,6 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.FPUtil.bfloat16
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -4059,8 +4024,6 @@ add_header_library(
   DEPENDS
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
-  FLAGS
-    MISC_MATH_BASIC_OPS_OPT
 )
 
 add_header_library(
@@ -4082,7 +4045,7 @@ add_header_library(
     libc.src.__support.FPUtil.basic_operations
     libc.src.__support.macros.config
   FLAGS
-    MISC_MATH_BASIC_OPS_OPT
+    FULLFP16_OPT
 )
 
 add_header_library(
